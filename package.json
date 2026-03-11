@@ -10,7 +10,7 @@
   "dependencies": {
     "@types/sequelize": "^4.28.15",
     "casbin": "^5.26.1",
-    "sequelize": "^6.31.1",
+    "sequelize": "^6.37.8",
     "sequelize-typescript": "^2.1.5",
     "sqlite3": "^5.1.6"
   },
